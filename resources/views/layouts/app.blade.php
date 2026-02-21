@@ -34,7 +34,7 @@
                 <div class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center font-bold">
                     E
                 </div>
-                <h1 class="text-lg md:text-xl font-bold tracking-wide">EBD-ID-W04</h1>
+                <h1 class="text-lg md:text-xl font-bold tracking-wide">EBD-ID-W06</h1>
             </div>
 
             <div class="flex items-center gap-2 md:gap-4 text-sm md:text-base">
